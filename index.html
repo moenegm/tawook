@@ -27,7 +27,7 @@
     "slogan": "Simply Delicious Wraps",
     "servesCuisine": ["Wraps", "Shawarma", "Fast Food"],
     "telephone": "+968 9611 7016",
-    "priceRange": "OMR 0.75 to 1.6",
+    "priceRange": "OMR 0.8 to 1.6",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Al Mazoon St",
@@ -202,9 +202,15 @@
 
     /* ---------- Extras ---------- */
     .extras { background: var(--bg-2); border-block: 1px solid var(--line); }
-    .extras-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
-    @media (max-width: 960px) { .extras-grid { grid-template-columns: repeat(3, 1fr); } }
-    @media (max-width: 480px) { .extras-grid { grid-template-columns: repeat(2, 1fr); } }
+    .extras-groups { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+    .extras-group { display: flex; flex-direction: column; }
+    .extras-group .extras-grid { flex: 1; }
+    .extras-group .group-title { font-family: "Bangers", sans-serif; font-weight: 400; letter-spacing: .05em; font-size: 28px; color: var(--lime); margin: 0 0 12px; text-align: center; }
+    .extras-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .extras-group:last-child .extras-grid { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 960px) { .extras-groups { grid-template-columns: 1fr; gap: 32px; } .extras-group:last-child .extras-grid { max-width: calc(50% - 8px); margin-inline: auto; } }
+    @media (max-width: 600px) { .extras-grid { grid-template-columns: repeat(2, 1fr); } .extras-group:last-child .extras-grid { max-width: none; } }
+    .extra .names { color: var(--muted); font-size: 12px; line-height: 1.4; margin: 0 0 8px; }
     .extra { text-align: center; background: #000; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 10px 18px; }
     .extra img { width: 100%; max-width: 150px; height: auto; aspect-ratio: 1; object-fit: cover; margin: 0 auto 8px; }
     .extra h4 { font-family: "Bangers", sans-serif; font-weight: 400; letter-spacing: .05em; font-size: 22px; margin: 0 0 6px; }
@@ -273,7 +279,8 @@
     /* ---------- Arabic ---------- */
     html[lang="ar"] body { font-family: "Tajawal", "Outfit", system-ui, sans-serif; }
     html[lang="ar"] .display,
-    html[lang="ar"] .extra h4 { font-family: "Lalezar", "Tajawal", sans-serif; letter-spacing: 0; line-height: 1.25; }
+    html[lang="ar"] .extra h4,
+    html[lang="ar"] .group-title { font-family: "Lalezar", "Tajawal", sans-serif; letter-spacing: 0; line-height: 1.25; }
     html[lang="ar"] .eyebrow,
     html[lang="ar"] .visit-row h4 { letter-spacing: 0; font-size: 15px; }
     html[lang="ar"] .hero-tag { font-size: clamp(30px, 5.4vw, 52px); }
@@ -327,7 +334,7 @@
     <div class="container hero-inner">
       <img class="hero-logo" src="assets/logo-light.svg" alt="Tawook طاووق: Simply Delicious Wraps" width="1536" height="930">
       <h1 class="display hero-tag" data-i18n="hero.tag"><span class="y">Fresh</span> ingredients. <span class="o">Bold</span> flavours.</h1>
-      <p class="lead" data-i18n="hero.lead">Six signature wraps, grilled to order, starting at just <strong style="color:var(--text)">0.750 OMR</strong>. Right here on Al Mazoon Street, Al Khoud.</p>
+      <p class="lead" data-i18n="hero.lead">Six signature wraps, grilled to order, starting at just <strong style="color:var(--text)">0.800 OMR</strong>. Right here on Al Mazoon Street, Al Khoud.</p>
       <div class="hero-cta">
         <a class="btn btn-wa" data-wa href="https://wa.me/96896117016?text=Hi%20Tawook!%20I%27d%20like%20to%20order" target="_blank" rel="noopener">
           <svg><use href="#i-wa"/></svg> <span data-i18n="cta.order">Order on WhatsApp</span>
@@ -352,7 +359,7 @@
         <h2 class="display section-title" data-i18n="menu.title">Our <span class="o">Signature</span> Wraps</h2>
         <p data-i18n="menu.sub">Every wrap comes in two sizes. Go light or go all in.</p>
         <div class="sizes">
-          <span class="size-chip" data-i18n="size.chip.s"><b>NOS15</b> Small wrap</span>
+          <span class="size-chip" data-i18n="size.chip.s"><b>NOS15</b> Half wrap</span>
           <span class="size-chip" data-i18n="size.chip.l"><b>SAROOKH30</b> Large wrap</span>
         </div>
       </div>
@@ -364,8 +371,8 @@
             <h3 class="display" data-i18n="w1.name"><span class="y">Mexican</span> Chicken</h3>
             <p data-i18n="w1.desc">Chicken, onions, bell peppers, jalapeño peppers, corn, cilantro lime sauce, lettuce</p>
             <div class="prices">
-              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.750<span data-i18n="cur">OMR</span></strong></div>
-              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.350<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.800<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.400<span data-i18n="cur">OMR</span></strong></div>
             </div>
           </div>
         </article>
@@ -376,8 +383,8 @@
             <h3 class="display" data-i18n="w2.name"><span class="l">Chinese</span> Chicken</h3>
             <p data-i18n="w2.desc">Chicken, onions, peppers, cabbage, special Asian sauce</p>
             <div class="prices">
-              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.750<span data-i18n="cur">OMR</span></strong></div>
-              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.350<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.800<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.400<span data-i18n="cur">OMR</span></strong></div>
             </div>
           </div>
         </article>
@@ -388,8 +395,8 @@
             <h3 class="display" data-i18n="w3.name"><span class="o">Tikka</span> Tawook</h3>
             <p data-i18n="w3.desc">Chicken, onions, cilantro, pickles, French fries, yogurt sauce</p>
             <div class="prices">
-              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.750<span data-i18n="cur">OMR</span></strong></div>
-              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.350<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.800<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.400<span data-i18n="cur">OMR</span></strong></div>
             </div>
           </div>
         </article>
@@ -400,8 +407,8 @@
             <h3 class="display" data-i18n="w4.name"><span class="y">Sheesh</span> Tawook</h3>
             <p data-i18n="w4.desc">Grilled chicken, garlic sauce, pickles, parsley, onions, French fries</p>
             <div class="prices">
-              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.750<span data-i18n="cur">OMR</span></strong></div>
-              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.350<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.800<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.400<span data-i18n="cur">OMR</span></strong></div>
             </div>
           </div>
         </article>
@@ -412,8 +419,8 @@
             <h3 class="display" data-i18n="w5.name"><span class="o">Buffalo</span> Chicken</h3>
             <p data-i18n="w5.desc">Grilled chicken, lettuce, onions, tomatoes, celery, buffalo sauce, ranch sauce</p>
             <div class="prices">
-              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.750<span data-i18n="cur">OMR</span></strong></div>
-              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.350<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price"><small data-i18n="size.s">NOS15</small><strong>0.800<span data-i18n="cur">OMR</span></strong></div>
+              <div class="price lg"><small data-i18n="size.l">SAROOKH30</small><strong>1.400<span data-i18n="cur">OMR</span></strong></div>
             </div>
           </div>
         </article>
@@ -438,15 +445,25 @@
     <div class="container">
       <div class="section-head reveal">
         <div class="eyebrow" data-i18n="extras.eyebrow">Complete the meal</div>
-        <h2 class="display section-title" data-i18n="extras.title"><span class="y">Extras</span> &amp; Add-ons</h2>
+        <h2 class="display section-title" data-i18n="extras.title"><span class="y">Extras</span> &amp; Drinks</h2>
       </div>
-      <div class="extras-grid">
-        <div class="extra reveal"><img src="assets/extra-1.webp" alt="Fries" loading="lazy" width="320" height="320"><h4 data-i18n="x1">Fries</h4><span class="tag">0.700 <span data-i18n="cur">OMR</span></span></div>
-        <div class="extra reveal"><img src="assets/extra-2.webp" alt="Coleslaw" loading="lazy" width="320" height="320"><h4 data-i18n="x2">Coleslaw</h4><span class="tag">0.700 <span data-i18n="cur">OMR</span></span></div>
-        <div class="extra reveal"><img src="assets/extra-3.webp" alt="Cheese" loading="lazy" width="320" height="320"><h4 data-i18n="x3">Cheese</h4><span class="tag">0.200 <span data-i18n="cur">OMR</span></span></div>
-        <div class="extra reveal"><img src="assets/extra-4.webp" alt="Sauces" loading="lazy" width="320" height="320"><h4 data-i18n="x4">Sauces</h4><span class="tag">0.100 <span data-i18n="cur">OMR</span></span></div>
-        <div class="extra reveal"><img src="assets/extra-5.webp" alt="Oasis Oman bottled water" loading="lazy" width="320" height="320"><h4 data-i18n="x5">Water</h4><span class="tag">0.150 <span data-i18n="cur">OMR</span></span></div>
-        <div class="extra reveal"><img src="assets/extra-6.webp" alt="Kinza soda cans" loading="lazy" width="320" height="320"><h4 data-i18n="x6">Sodas</h4><span class="tag">0.400 <span data-i18n="cur">OMR</span></span></div>
+      <div class="extras-groups">
+        <div class="extras-group">
+          <h3 class="group-title" data-i18n="extras.group">Extras</h3>
+          <div class="extras-grid">
+            <div class="extra reveal"><img src="assets/extra-1.webp" alt="Fries" loading="lazy" width="320" height="320"><h4 data-i18n="x1">Fries</h4><span class="tag">0.700 <span data-i18n="cur">OMR</span></span></div>
+            <div class="extra reveal"><img src="assets/extra-2.webp" alt="Coleslaw" loading="lazy" width="320" height="320"><h4 data-i18n="x2">Coleslaw</h4><span class="tag">0.900 <span data-i18n="cur">OMR</span></span></div>
+            <div class="extra reveal"><img src="assets/extra-3.webp" alt="Cheese" loading="lazy" width="320" height="320"><h4 data-i18n="x3">Cheese</h4><span class="tag">0.200 <span data-i18n="cur">OMR</span></span></div>
+            <div class="extra reveal"><img src="assets/extra-4.webp" alt="Sauces" loading="lazy" width="320" height="320"><h4 data-i18n="x4">Sauces</h4><p class="names" data-i18n="x4.names">Garlic&nbsp;· Chipotle&nbsp;· Jalapeño&nbsp;Cilantro&nbsp;· Buffalo&nbsp;· Ranch</p><span class="tag">0.100 <span data-i18n="cur">OMR</span></span></div>
+          </div>
+        </div>
+        <div class="extras-group">
+          <h3 class="group-title" data-i18n="drinks.group">Drinks</h3>
+          <div class="extras-grid">
+            <div class="extra reveal"><img src="assets/extra-5.webp" alt="Oasis Oman bottled water" loading="lazy" width="320" height="320"><h4 data-i18n="x5">Water</h4><span class="tag">0.150 <span data-i18n="cur">OMR</span></span></div>
+            <div class="extra reveal"><img src="assets/extra-6.webp" alt="Kinza soft drink cans" loading="lazy" width="320" height="320"><h4 data-i18n="x6">Kinza</h4><span class="tag">0.400 <span data-i18n="cur">OMR</span></span></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -554,12 +571,12 @@
       'cta.order': 'اطلب عبر واتساب',
       'cta.menu': 'تصفح القائمة',
       'hero.tag': '<span class="y">مكونات</span> طازجة. <span class="o">نكهات</span> جريئة.',
-      'hero.lead': 'ستة أنواع من الراب المميز، تُحضّر عند الطلب، وتبدأ من <strong style="color:var(--text)">0.750 ر.ع.</strong> تجدنا في شارع مزون، الخوض.',
+      'hero.lead': 'ستة أنواع من الراب المميز، تُحضّر عند الطلب، وتبدأ من <strong style="color:var(--text)">0.800 ر.ع.</strong> تجدنا في شارع مزون، الخوض.',
       'hero.loc': 'الخوض، شارع مزون',
       'menu.eyebrow': 'القائمة',
       'menu.title': 'تشكيلتنا <span class="o">المميزة</span> من الراب',
       'menu.sub': 'كل راب متوفر بحجمين، اختر ما يناسب جوعك.',
-      'size.chip.s': '<b>نص ١٥</b> راب صغير',
+      'size.chip.s': '<b>نص ١٥</b> نص راب',
       'size.chip.l': '<b>صاروخ ٣٠</b> راب كبير',
       'size.s': 'نص ١٥',
       'size.l': 'صاروخ ٣٠',
@@ -578,7 +595,9 @@
       'w6.desc': 'لحم بقري، جبن، خس، طماطم، بصل، مخلل، صلصة البرجر الخاصة',
       'extras.eyebrow': 'أكمل وجبتك',
       'extras.title': '<span class="y">الإضافات</span> والمشروبات',
-      'x1': 'بطاطس مقلية', 'x2': 'كولسلو', 'x3': 'جبن', 'x4': 'صلصات', 'x5': 'ماء', 'x6': 'مشروبات غازية',
+      'extras.group': 'الإضافات', 'drinks.group': 'المشروبات',
+      'x1': 'بطاطس مقلية', 'x2': 'كولسلو', 'x3': 'جبن', 'x4': 'صلصات', 'x5': 'ماء', 'x6': 'كينزا',
+      'x4.names': 'ثوم&nbsp;· تشيبوتلي&nbsp;· هالبينو&nbsp;بالكزبرة&nbsp;· بافلو&nbsp;· رانش',
       'why1.h': 'طازج كل يوم',
       'why1.p': 'خضار مقرمشة، صلصات نحضّرها بأنفسنا، ودجاج متبّل في المطعم. كل شيء يُحضّر طازجاً.',
       'why2.h': 'نكهات جريئة',
