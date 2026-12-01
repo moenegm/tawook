@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tawook | Simply Delicious Wraps in Al Khoud, Seeb</title>
-  <meta name="description" content="Tawook طاووق: fresh chicken &amp; beef wraps on Al Mazoon St, Al Khoud, Seeb. Open Sat to Thu 12pm to 12am, Fri 3pm to 12am. Order on WhatsApp 9611 7016.">
+  <meta name="description" content="Tawook طاووق: fresh chicken &amp; beef wraps on Al Mazoon St, Al Khoud, Seeb. Open daily 12pm to 11:30pm. Order on WhatsApp 9611 7016.">
   <meta name="theme-color" content="#0f1410">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icon.png">
 
   <meta property="og:type" content="restaurant">
   <meta property="og:title" content="Tawook | Simply Delicious Wraps">
-  <meta property="og:description" content="Fresh ingredients, bold flavours. Al Mazoon St, Seeb. Open Sat to Thu 12pm to 12am, Fri 3pm to 12am.">
+  <meta property="og:description" content="Fresh ingredients, bold flavours. Al Mazoon St, Seeb. Open daily 12pm to 11:30pm.">
   <meta property="og:image" content="assets/logo-glow.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,12 +39,12 @@
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
       "opens": "12:00",
-      "closes": "00:00"
+      "closes": "23:30"
     }, {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": "Friday",
-      "opens": "15:00",
-      "closes": "00:00"
+      "opens": "12:00",
+      "closes": "23:30"
     }]
   }
   </script>
@@ -147,14 +147,14 @@
 
     .hero-wraps { position: absolute; inset: 0; pointer-events: none; }
     .hero-wraps img {
-      position: absolute; width: clamp(150px, 20vw, 280px); border-radius: 50%;
-      mask-image: radial-gradient(circle, #000 55%, transparent 71%);
+      position: absolute; width: clamp(190px, 26vw, 380px); height: auto;
+      filter: drop-shadow(0 18px 24px rgba(0,0,0,.4));
       opacity: .9;
     }
     .hero-wraps .w1 { left: -40px; top: 18%; transform: rotate(-14deg); }
     .hero-wraps .w2 { right: -40px; top: 12%; transform: rotate(12deg) scaleX(-1); }
-    .hero-wraps .w3 { right: 4%; bottom: -30px; transform: rotate(-8deg); }
-    .hero-wraps .w4 { left: 3%; bottom: -40px; transform: rotate(10deg) scaleX(-1); }
+    .hero-wraps .w3 { right: -35px; bottom: 10px; width: clamp(180px, 23vw, 330px); transform: rotate(-8deg) scaleX(-1); }
+    .hero-wraps .w4 { left: -35px; bottom: 10px; width: clamp(180px, 23vw, 330px); transform: rotate(8deg); }
     @media (max-width: 900px) { .hero-wraps .w1, .hero-wraps .w2 { opacity: .35; } .hero-wraps .w3, .hero-wraps .w4 { display: none; } }
 
     /* ---------- Section heads ---------- */
@@ -326,10 +326,10 @@
   <!-- ===== Hero ===== -->
   <header class="hero" id="top">
     <div class="hero-wraps" aria-hidden="true">
-      <img class="w1" src="assets/wrap-1.webp" alt="">
-      <img class="w2" src="assets/wrap-6.webp" alt="">
-      <img class="w3" src="assets/wrap-5.webp" alt="">
-      <img class="w4" src="assets/wrap-3.webp" alt="">
+      <img class="w1" src="assets/hero-sheesh-cutout.webp" alt="">
+      <img class="w2" src="assets/hero-cheeseburger-cutout.webp" alt="">
+      <img class="w3" src="assets/hero-chinese-cutout.webp" alt="">
+      <img class="w4" src="assets/hero-mexican-cutout.webp" alt="">
     </div>
     <div class="container hero-inner">
       <img class="hero-logo" src="assets/logo-light.svg" alt="Tawook طاووق: Simply Delicious Wraps" width="1536" height="930">
@@ -342,7 +342,7 @@
         <a class="btn btn-ghost" href="#menu" data-i18n="cta.menu">See the menu</a>
       </div>
       <div class="hero-meta">
-        <span><i class="status-dot" id="statusDot"></i> <span id="statusText">Open daily until 12am</span></span>
+        <span><i class="status-dot" id="statusDot"></i> <span id="statusText">Open daily until 11:30pm</span></span>
         <span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
           <span data-i18n="hero.loc">Al Mazoon St, Al Khoud</span>
@@ -366,7 +366,7 @@
 
       <div class="menu-grid">
         <article class="item reveal">
-          <div class="item-img"><img src="assets/wrap-1.webp" alt="Mexican Chicken wrap" loading="lazy" width="512" height="512"></div>
+          <div class="item-img"><img src="assets/mexican-chicken-photo.webp" alt="Mexican Chicken wrap" loading="lazy" width="1200" height="900"></div>
           <div class="item-body">
             <h3 class="display" data-i18n="w1.name"><span class="y">Mexican</span> Chicken</h3>
             <p data-i18n="w1.desc">Chicken, onions, bell peppers, jalapeño peppers, corn, cilantro lime sauce, lettuce</p>
@@ -378,7 +378,7 @@
         </article>
 
         <article class="item reveal">
-          <div class="item-img"><img src="assets/wrap-2.webp" alt="Chinese Chicken wrap" loading="lazy" width="512" height="512"></div>
+          <div class="item-img"><img src="assets/chinese-chicken-photo.webp" alt="Chinese Chicken wrap" loading="lazy" width="1200" height="900"></div>
           <div class="item-body">
             <h3 class="display" data-i18n="w2.name"><span class="l">Chinese</span> Chicken</h3>
             <p data-i18n="w2.desc">Chicken, onions, peppers, cabbage, special Asian sauce</p>
@@ -390,7 +390,7 @@
         </article>
 
         <article class="item reveal">
-          <div class="item-img"><img src="assets/wrap-3.webp" alt="Tikka Tawook wrap" loading="lazy" width="512" height="512"></div>
+          <div class="item-img"><img src="assets/tikka-tawook-photo.webp" alt="Tikka Tawook wrap" loading="lazy" width="1200" height="900"></div>
           <div class="item-body">
             <h3 class="display" data-i18n="w3.name"><span class="o">Tikka</span> Tawook</h3>
             <p data-i18n="w3.desc">Chicken, onions, cilantro, pickles, French fries, yogurt sauce</p>
@@ -402,7 +402,7 @@
         </article>
 
         <article class="item reveal">
-          <div class="item-img"><img src="assets/wrap-4.webp" alt="Sheesh Tawook wrap" loading="lazy" width="512" height="512"></div>
+          <div class="item-img"><img src="assets/sheesh-tawook-photo.webp" alt="Sheesh Tawook wrap" loading="lazy" width="1200" height="900"></div>
           <div class="item-body">
             <h3 class="display" data-i18n="w4.name"><span class="y">Sheesh</span> Tawook</h3>
             <p data-i18n="w4.desc">Grilled chicken, garlic sauce, pickles, parsley, onions, French fries</p>
@@ -414,7 +414,7 @@
         </article>
 
         <article class="item reveal">
-          <div class="item-img"><img src="assets/wrap-5.webp" alt="Buffalo Chicken wrap" loading="lazy" width="512" height="512"></div>
+          <div class="item-img"><img src="assets/buffalo-chicken-photo.webp" alt="Buffalo Chicken wrap" loading="lazy" width="1200" height="900"></div>
           <div class="item-body">
             <h3 class="display" data-i18n="w5.name"><span class="o">Buffalo</span> Chicken</h3>
             <p data-i18n="w5.desc">Grilled chicken, lettuce, onions, tomatoes, celery, buffalo sauce, ranch sauce</p>
@@ -426,7 +426,7 @@
         </article>
 
         <article class="item reveal">
-          <div class="item-img"><img src="assets/wrap-6.webp" alt="Cheeseburger Sarookh wrap" loading="lazy" width="512" height="512"></div>
+          <div class="item-img"><img src="assets/cheeseburger-photo.webp" alt="Cheeseburger Sarookh wrap" loading="lazy" width="1200" height="900"></div>
           <div class="item-body">
             <h3 class="display" data-i18n="w6.name"><span class="y">Cheeseburger</span> Sarookh</h3>
             <p data-i18n="w6.desc">Beef, cheese, lettuce, tomatoes, onions, pickles, special burger sauce</p>
@@ -485,7 +485,7 @@
         <div class="why reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
           <h3 data-i18n="why3.h">Open late</h3>
-          <p data-i18n="why3.p">Lunch, dinner or a late craving. We're serving until midnight every night.</p>
+          <p data-i18n="why3.p">Lunch, dinner or a late craving. We're serving until 11:30 PM every night.</p>
         </div>
       </div>
     </div>
@@ -506,7 +506,7 @@
           </div>
           <div class="visit-row">
             <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-            <div><h4 data-i18n="visit.hours.h">Hours</h4><p data-i18n="visit.hours">Saturday to Thursday · 12:00 PM to 12:00 AM<br>Friday · 3:00 PM to 12:00 AM</p></div>
+            <div><h4 data-i18n="visit.hours.h">Hours</h4><p data-i18n="visit.hours">Daily · 12:00 PM to 11:30 PM</p></div>
           </div>
           <div class="visit-row">
             <div class="ico"><svg><use href="#i-wa"/></svg></div>
@@ -603,13 +603,13 @@
       'why2.h': 'نكهات جريئة',
       'why2.p': 'من المكسيكي إلى الصيني إلى شيش طاووق الكلاسيكي: ستة أنواع من الراب، ولكل واحد طعمه الخاص.',
       'why3.h': 'مفتوح حتى وقت متأخر',
-      'why3.p': 'غداء أو عشاء أو جوع آخر الليل. نستقبلكم كل يوم حتى منتصف الليل.',
+      'why3.p': 'غداء أو عشاء أو جوع آخر الليل. نستقبلكم كل يوم حتى 11:30 مساءً.',
       'visit.eyebrow': 'موقعنا',
       'visit.title': 'تعال <span class="o">جوعان</span>',
       'visit.addr.h': 'العنوان',
       'visit.addr': 'شارع مزون، الخوض<br>السيب 132، مسقط، سلطنة عُمان',
       'visit.hours.h': 'ساعات العمل',
-      'visit.hours': 'السبت إلى الخميس · من 12:00 ظهراً حتى 12:00 منتصف الليل<br>الجمعة · من 3:00 عصراً حتى 12:00 منتصف الليل',
+      'visit.hours': 'يومياً · من 12:00 ظهراً حتى 11:30 مساءً',
       'visit.wa.h': 'الطلب / واتساب',
       'visit.dir': 'الاتجاهات على الخريطة',
       'band.kicker': 'SIMPLY DELICIOUS WRAPS',
@@ -617,15 +617,16 @@
       'band.p': 'أرسل طلبك عبر واتساب وسيكون جاهزاً عند وصولك.',
       'footer': 'طاووق Tawook · شارع مزون، الخوض، السيب'
     };
-    // Open / closed status, using Muscat time (UTC+4). Closes at midnight every day.
+    // Open / closed status, using Muscat time (UTC+4). Closes at 11:30 PM every day.
     const now = new Date();
     const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Asia/Muscat' }).format(now));
-    const isFriday = new Intl.DateTimeFormat('en-GB', { weekday: 'short', timeZone: 'Asia/Muscat' }).format(now) === 'Fri';
-    const isOpen = hour >= (isFriday ? 15 : 12);
+    const minute = Number(new Intl.DateTimeFormat('en-GB', { minute: 'numeric', timeZone: 'Asia/Muscat' }).format(now));
+    const minutes = hour * 60 + minute;
+    const isOpen = minutes >= 12 * 60 && minutes < 23 * 60 + 30;
 
     const META = {
-      en: { title: document.title, wa: 'Hi Tawook! I\'d like to order', open: 'Open now · until 12am', closed: isFriday ? 'Closed now · opens at 3pm' : 'Closed now · opens at 12pm' },
-      ar: { title: 'طاووق | راب لذيذ وبكل بساطة في الخوض، السيب', wa: 'مرحباً طاووق! أود أن أطلب', open: 'مفتوح الآن · حتى 12 منتصف الليل', closed: isFriday ? 'مغلق الآن · نفتح 3 عصراً' : 'مغلق الآن · نفتح 12 ظهراً' }
+      en: { title: document.title, wa: 'Hi Tawook! I\'d like to order', open: 'Open now · until 11:30pm', closed: 'Closed now · opens at 12pm' },
+      ar: { title: 'طاووق | راب لذيذ وبكل بساطة في الخوض، السيب', wa: 'مرحباً طاووق! أود أن أطلب', open: 'مفتوح الآن · حتى 11:30 مساءً', closed: 'مغلق الآن · نفتح 12 ظهراً' }
     };
     const EN = {};
     document.querySelectorAll('[data-i18n]').forEach(el => { EN[el.dataset.i18n] = el.innerHTML; });

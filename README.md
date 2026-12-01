@@ -4,5 +4,5 @@ Landing page for Tawook (طاووق), a wrap shop on Al Mazoon St, Al Khoud, See
 
 Static site: `index.html` plus `assets/`. No build step. Host it on GitHub Pages or any static host.
 
-- Hours: Saturday to Thursday 12pm to 12am, Friday 3pm to 12am
+- Hours: Daily 12pm to 11:30pm
 - Orders: WhatsApp +968 9611 7016
