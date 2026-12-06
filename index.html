@@ -210,6 +210,9 @@
     .extras-group:last-child .extras-grid { grid-template-columns: repeat(2, 1fr); }
     @media (max-width: 960px) { .extras-groups { grid-template-columns: 1fr; gap: 32px; } .extras-group:last-child .extras-grid { max-width: calc(50% - 8px); margin-inline: auto; } }
     @media (max-width: 600px) { .extras-grid { grid-template-columns: repeat(2, 1fr); } .extras-group:last-child .extras-grid { max-width: none; } }
+    .dessert-group { margin-top: 28px; }
+    .dessert-grid { display: grid; max-width: 360px; margin-inline: auto; }
+    .dessert-grid .extra img { max-width: none; aspect-ratio: 4 / 3; }
     .extra .names { color: var(--muted); font-size: 12px; line-height: 1.4; margin: 0 0 8px; }
     .extra { text-align: center; background: #000; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 10px 18px; }
     .extra img { width: 100%; max-width: 150px; height: auto; aspect-ratio: 1; object-fit: cover; margin: 0 auto 8px; }
@@ -465,6 +468,12 @@
           </div>
         </div>
       </div>
+      <div class="extras-group dessert-group">
+        <h3 class="group-title" data-i18n="desserts.group">Desserts</h3>
+        <div class="dessert-grid">
+          <div class="extra reveal"><img src="assets/large-chocolate-chip-brownie.webp" alt="Large chocolate chip brownie with chocolate drizzle" loading="lazy" width="1000" height="799"><h4 data-i18n="x7">Large Chocolate Chip Brownie</h4><span class="tag">1.600 <span data-i18n="cur">OMR</span></span></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -595,6 +604,7 @@
       'w6.desc': 'لحم بقري، جبن، خس، طماطم، بصل، مخلل، صلصة البرجر الخاصة',
       'extras.eyebrow': 'أكمل وجبتك',
       'extras.title': '<span class="y">الإضافات</span> والمشروبات',
+      'desserts.group': 'الحلويات', 'x7': 'براوني كبير برقائق الشوكولاتة',
       'extras.group': 'الإضافات', 'drinks.group': 'المشروبات',
       'x1': 'بطاطس مقلية', 'x2': 'كولسلو', 'x3': 'جبن', 'x4': 'صلصات', 'x5': 'ماء', 'x6': 'كينزا',
       'x4.names': 'ثوم&nbsp;· تشيبوتلي&nbsp;· هالبينو&nbsp;بالكزبرة&nbsp;· بافلو&nbsp;· رانش',
