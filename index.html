@@ -45,7 +45,8 @@
       "dayOfWeek": "Friday",
       "opens": "12:00",
       "closes": "23:30"
-    }]
+    }],
+    "sameAs": ["https://www.instagram.com/tawook.om/"]
   }
   </script>
 
@@ -258,6 +259,8 @@
     footer { padding: 36px 0 110px; color: var(--muted); font-size: 14px; }
     footer .container { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
     footer img { height: 34px; width: auto; }
+    .footer-ig { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; }
+    .footer-ig:hover { color: var(--lime); }
     @media (min-width: 721px) { footer { padding-bottom: 36px; } }
 
     /* ---------- Floating WhatsApp (mobile) ---------- */
@@ -306,6 +309,7 @@
   <!-- WhatsApp icon reused below -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.04 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.81 11.81 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
   </svg>
 
   <nav class="nav" id="nav">
@@ -521,6 +525,10 @@
             <div class="ico"><svg><use href="#i-wa"/></svg></div>
             <div><h4 data-i18n="visit.wa.h">Order / WhatsApp</h4><p><a class="ltr" href="https://wa.me/96896117016" target="_blank" rel="noopener">+968 9611 7016</a></p></div>
           </div>
+          <div class="visit-row">
+            <div class="ico"><svg><use href="#i-ig"/></svg></div>
+            <div><h4 data-i18n="visit.ig.h">Instagram</h4><p><a class="ltr" href="https://www.instagram.com/tawook.om/" target="_blank" rel="noopener">@tawook.om</a></p></div>
+          </div>
           <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Al+Mazoon+St%2C+Sib+132%2C+Oman" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
             <span data-i18n="visit.dir">Get directions</span>
@@ -550,6 +558,7 @@
     <div class="container">
       <img src="assets/icon.svg" alt="Tawook" width="25" height="34">
       <span>© <span id="yr">2026</span> <span data-i18n="footer">Tawook طاووق · Al Mazoon St, Al Khoud, Seeb</span></span>
+      <a class="footer-ig" href="https://www.instagram.com/tawook.om/" target="_blank" rel="noopener" aria-label="Tawook on Instagram"><svg width="20" height="20"><use href="#i-ig"/></svg> <span class="ltr">@tawook.om</span></a>
     </div>
   </footer>
 
@@ -621,6 +630,7 @@
       'visit.hours.h': 'ساعات العمل',
       'visit.hours': 'يومياً · من 12:00 ظهراً حتى 11:30 مساءً',
       'visit.wa.h': 'الطلب / واتساب',
+      'visit.ig.h': 'إنستغرام',
       'visit.dir': 'الاتجاهات على الخريطة',
       'band.kicker': 'SIMPLY DELICIOUS WRAPS',
       'band.h': 'جوعان؟ رسالة واحدة تكفي.',
